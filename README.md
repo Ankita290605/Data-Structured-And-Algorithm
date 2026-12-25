@@ -599,6 +599,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Ankita290605/Data-Structured-And-Algorithm/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/Ankita290605/Data-Structured-And-Algorithm/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Ankita290605/Data-Structured-And-Algorithm/tree/master/0202-happy-number) |
+| [0319-bulb-switcher](https://github.com/Ankita290605/Data-Structured-And-Algorithm/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Ankita290605/Data-Structured-And-Algorithm/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Ankita290605/Data-Structured-And-Algorithm/tree/master/0342-power-of-four) |
 | [0415-add-strings](https://github.com/Ankita290605/Data-Structured-And-Algorithm/tree/master/0415-add-strings) |
@@ -946,6 +947,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Ankita290605/Data-Structured-And-Algorithm/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/Ankita290605/Data-Structured-And-Algorithm/tree/master/1025-divisor-game) |
 ## Impartial Game
 |  |
